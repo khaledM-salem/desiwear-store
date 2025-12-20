@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "slug": "mens-cotton-kurta",
+    "name": "Men's Cotton Kurta",
+    "category": "Men",
+    "price": 49.99,
+    "image": "MenCotton.jpg",
+    "description": "Crafted from breathable cotton, this kurta keeps you cool and stylish for casual gatherings or festive celebrations.",
+    "tags": ["cotton", "traditional", "summer"],
+    "popularity": 87,
+    "releasedAt": "2024-07-15"
+  },
+  {
+    "id": 2,
+    "slug": "womens-embroidered-shalwar-kameez",
+    "name": "Women's Embroidered Shalwar Kameez",
+    "category": "Women",
+    "price": 69.99,
+    "image": "WomenEmbroidered.jpg",
+    "description": "An elegant shalwar kameez featuring intricate embroidery and a flowing silhouette perfect for special occasions.",
+    "tags": ["embroidered", "festive", "silk"],
+    "popularity": 95,
+    "releasedAt": "2024-11-01"
+  },
+  {
+    "id": 3,
+    "slug": "festive-sherwani-set",
+    "name": "Festive Sherwani Set",
+    "category": "Festive",
+    "price": 89.99,
+    "image": "Festive.jpg",
+    "description": "A classic sherwani with rich detailing and matching bottoms, designed to stand out at weddings and celebrations.",
+    "tags": ["sherwani", "wedding", "premium"],
+    "popularity": 78,
+    "releasedAt": "2024-05-10"
+  }
+]
