@@ -11,7 +11,7 @@ A modern React + TypeScript ecommerce storefront showcasing DesiWear’s curated
 
 ```bash
 # Install dependencies
-dpnm install # if you use pnpm via alias `pnpm`, run `pnpm install`
+pnpm install
 
 # Start the Vite dev server
 pnpm dev
