@@ -2,6 +2,8 @@
 
 A modern React + TypeScript ecommerce storefront showcasing DesiWear’s curated South Asian fashion collections. Built with Vite, Tailwind CSS, Zustand, react-hook-form, and react-helmet-async, the app features optimized SEO metadata, product filters, CRM event tracking, and a responsive, accessible UI.
 
+Built as a project during my MSc in Computing at Liverpool John Moores University. It is a study project, not a commercial client store.
+
 ## Prerequisites
 
 - Node.js 18 or newer (project tested with Node 22)
@@ -82,4 +84,4 @@ Jest and React Testing Library cover key UI flows. You can run tests in watch mo
 
 ## License
 
-MIT © DesiWear
+MIT © Khaled Salem
